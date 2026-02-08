@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Latte - Future Tech Collection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#FBF9F0',
+                100: '#F4ECD6',
+                200: '#E9D5A3',
+                300: '#DEBE70',
+                400: '#D4A83E',
+                500: '#B88B2A', // Latte/Coffee Gold
+                600: '#946C1B',
+                700: '#705014',
+                800: '#4D360D',
+                900: '#291C07',
+                950: '#1A1103',
+              },
+              stone: {
+                50: '#fafaf9',
+                100: '#f5f5f4',
+                200: '#e7e5e4',
+                800: '#292524',
+                900: '#1c1917',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            backgroundImage: {
+              'gold-gradient': 'linear-gradient(135deg, #B88B2A 0%, #E9D5A3 50%, #946C1B 100%)',
+              'gold-subtle': 'linear-gradient(to right, #FBF9F0, #FFFFFF)',
+            },
+            boxShadow: {
+              'gold': '0 10px 40px -10px rgba(184, 139, 42, 0.3)',
+              'gold-sm': '0 4px 15px -3px rgba(184, 139, 42, 0.2)',
+            },
+            animation: {
+              'loop-scroll': 'loop-scroll 40s linear infinite',
+              'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+            },
+            keyframes: {
+              'loop-scroll': {
+                from: { transform: 'translateX(0)' },
+                to: { transform: 'translateX(-100%)' },
+              },
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400&family=Playfair+Display:wght@600;700;800&display=swap');
+      
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #FFFFFF;
+        color: #1C1917; /* Stone 900 */
+      }
+      
+      .text-gold-gradient {
+        background: linear-gradient(135deg, #B88B2A 0%, #CFB53B 50%, #946C1B 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+      }
+      
+      .bg-gold-gradient {
+        background: linear-gradient(135deg, #B88B2A 0%, #D4A83E 100%);
+      }
+
+      /* Utility to pause animation on hover */
+      .group:hover .animate-loop-scroll {
+        animation-play-state: paused;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
